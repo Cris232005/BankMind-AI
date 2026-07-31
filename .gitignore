@@ -23,18 +23,15 @@ uploads/
 *.pt
 *.pth
 *.safetensors
+backend/app/services/chatbot_model/
 
 # DLLs
 *.dll
 
 # Logs
 *.log
+*.err
 
-# AI Models
-backend/app/services/chatbot_model/
-
-# Model files
-*.pkl
-*.pt
-*.pth
-*.safetensors
+# Temporary files
+*.tmp
+*.cache
