@@ -1,0 +1,1 @@
+﻿"""BankMind API application package."""

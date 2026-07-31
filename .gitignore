@@ -1,0 +1,40 @@
+# Python
+backend/.venv/
+__pycache__/
+*.pyc
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Environment
+.env
+*.env
+
+# IDE
+.vscode/
+.idea/
+
+# Uploads
+uploads/
+
+# ML Models
+*.pkl
+*.pt
+*.pth
+*.safetensors
+
+# DLLs
+*.dll
+
+# Logs
+*.log
+
+# AI Models
+backend/app/services/chatbot_model/
+
+# Model files
+*.pkl
+*.pt
+*.pth
+*.safetensors
